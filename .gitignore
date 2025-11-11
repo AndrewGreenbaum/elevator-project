@@ -1,0 +1,32 @@
+# Compiled Object files
+*.o
+*.obj
+
+# Executables
+*.exe
+*.out
+a.out
+elevator_game
+main
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Mac OS
+.DS_Store
+
+# Build directories
+build/
+bin/
+
+# Test outputs
+*.log
+test_output.txt
+
+# Backup files
+*.bak
+*~
